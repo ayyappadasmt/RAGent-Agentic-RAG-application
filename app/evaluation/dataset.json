@@ -1,0 +1,29 @@
+[
+  
+  {
+    "question": "What should an employee do if MFA authentication fails?",
+    "reference": "Set the phone's date and time to automatic, restart Acme Authenticator and try again. After 3 failed attempts VPN access locks for 30 minutes. If it still fails after that, contact the IT Helpdesk at extension 4357 or helpdesk@acme.example."
+  },
+
+  {
+    "question": "Which VPN client is approved for company use?",
+    "reference": "Only AcmeConnect is approved. Third-party VPN clients are prohibited."
+  },
+  
+  {
+    "question": "Are SMS codes accepted for VPN multi-factor authentication?",
+    "reference": "No. MFA is done through the Acme Authenticator app and SMS codes are not accepted."
+  },
+  
+  {
+    "question": "When does a VPN session disconnect automatically?",
+    "reference": "After 30 minutes of inactivity. A single session can last at most 12 hours before signing in again."
+  },
+  
+
+  
+  {
+    "question": "What is the company's work-from-home reimbursement limit?",
+    "reference": "The provided policy documents do not contain information about work-from-home reimbursement."
+  }
+]
